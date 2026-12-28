@@ -327,3 +327,14 @@ This file stores a persistent record of our conversations, decisions, preference
 - **Images:** 12 images all verified 200, each with Google Images heading link and source link. No em dashes/en dashes; all '-'.
 - **Timeline:** depart 8:00; breakfast 9:15-10:00; Mannings 10:45-11:20; Hampden/village 11:40-12:25; lunch The Lookout 12:45-1:45; Red Rocks 2:00-2:45; Bendeela 3:20-7:15; home ~9:30 pm. Optional stay for sunset ~8:09 and leave ~8:20, home ~10:35.
 - **Note:** new file is independent of `Southern Highlands Trip.md`; user may want to choose one for 30 Dec.
+
+## Session 12 update - Kangaroo Valley Day Trip photos + optional notes
+- User reported place photos were broken and asked to fix + add relevant photos. Also shared notes on Bendeela (wombats/kangaroos/river sunset), Kangaroo Valley Golf Course no-through road kangaroos at sunset, Drawing Room Rocks (3 km return, 25 min from KV), kayaking.
+- **Fixed photos:** downloaded all 12 old external photos and saved optimized local JPEGs in `images/kangaroo-valley/` (16 files, ~1.4 MB). Replaced all `<img src>` remote URLs in `Kangaroo Valley Day Trip.md` with relative local paths. Added extra photos: Kangaroo Valley village, golf course, Drawing Room Rocks, kayak.
+- **Bendeela section expanded:** wombats begin emerging ~1 hr before sunset; park at second toilet block and walk down little hill to burrows, greatest concentration toward end of campground; kangaroos common on grass/river flats late afternoon; river catches warm light towards sunset.
+- **Added `Optional Extras From Your Notes` section** (not in main 5-stop plan):
+  - **Kangaroo Valley Golf Course** (391 Mount Scanzi Rd; from Hampden Bridge follow Mount Scanzi Rd 3-4 km; sharp left before entrance onto quiet no-through road that loops above course; drive slowly/stay in car; huge kangaroo mobs, best early morning/sunset; optional 15-25 min).
+  - **Drawing Room Rocks** (Woodhill Mountain Rd, Brogers Creek/Berry area; ~25 min from KV; 3 km return, 188 m climb, 1-1.5 hr; steep/rough; unfenced cliffs; parking only ~2 cars at trailhead; excellent sunset/sunrise; best as swap for Red Rocks or separate day).
+  - **Kayak on Kangaroo River** (Kangaroo Valley Kayaks at Hampden Bridge, 0428 999 426; Hampden Bridge -> Bendeela 5 km one-way, min 2.5 hr, double $150 / single $75, 1.5 km small rapids, competent swimmers, 8+; flat-water Bendeela paddle min 2 hr, double $150/single $75/family canoe $150, novices/kids 5+, competent swimmers; Kangaroo Valley Safaris 2031 Moss Vale Rd, 7 days 8am-5pm, 02 4465 1502).
+  - Optional extras have photos, Google Images links and Google Maps links; main plan remains 5 stops, home ~9:30 pm.
+- All photos local; no remote img tags; no em/en dashes.
