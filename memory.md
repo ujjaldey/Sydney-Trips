@@ -310,3 +310,20 @@ This file stores a persistent record of our conversations, decisions, preference
 
 ## Session 11 update - home address
 - User set start/end (home) to **7 Australia Avenue, Sydney Olympic Park NSW 2127**. Updated header, route, loop times, all Google Maps origin/destination links, driving legs, sun/light table, timeline, sections and references to use 7 Australia Ave. Map link verified resolving to "Home (7 Australia Ave)".
+
+---
+
+## Session 12 - 2026-12-28 (New Kangaroo Valley one-day trip for Wed 30 Dec 2026)
+- User asked for a **new 1-day Kangaroo Valley trip on Wed 30 Dec 2026**, start/end **7 Australia Ave, Sydney Olympic Park**, depart 0800, return at night, visit Kangaroo Valley + nearby places, suggest cheap/good breakfast and lunch on the way, only 4-5 top places, relaxed trip, create new md file.
+- Created **`Kangaroo Valley Day Trip.md`** with 5 top places only:
+  1. **Mannings Lookout** (NPWS, off Mannings Lookout Rd; 100 m each way, 10-15 min, easy, fenced lookout; unsealed 2WD; parking at end; views over Kangaroo Valley/Morton NP/Budderoo NP).
+  2. **Hampden Bridge + Kangaroo Valley village** (77 m timber-decked suspension bridge opened 1898; pedestrian footway; park near bridge/village; flat walk across bridge 5-10 min return).
+  3. **The Lookout Cambewarra Mountain** (182 Cambewarra Lookout Rd, Beaumont NSW 2577; weekdays 10am-3pm, weekends 9am-3pm; 4.6/1,974 reviews; $20-40; casual lunch with Shoalhaven view; drive-up parking).
+  4. **Red Rocks Trig walking track** (1 km return, Grade 3, 20-40 min; Leebold Hill Rd 5 km then Red Rocks trig trail 500 m; unsealed/boggy after rain; parking at intersections; no water/toilets; views over Kangaroo Valley/Morton NP).
+  5. **Bendeela Recreation Area** (Bendeela Rd; open 24h; free day use; Kangaroo River, wombats at dawn/dusk; stay 5 m away; no pets/fires/drones; toilets + drinking water; camping booked out 27-30 Dec but day visits fine; **Tallowa Dam closed until mid-2027**).
+- **Breakfast on the way:** primary **The Highlands Classic Cafe**, 6A Bowral Rd, Mittagong NSW 2575; 0477 669 679; Mon-Fri 6am-3pm, Sat-Sun 7am-3pm; 4.5/96 reviews; cheap menu - bacon & egg roll $12, BAE $12, toasties $9, big breakfast $25; backup **Station Coffee House**, 12 Bowral Rd, Mittagong; (02) 4871 1171; 4.5/~850 reviews; 6am-4pm weekdays; mains ~$29-30.
+- **Lunch options:** primary **The Lookout Cambewarra Mountain** (view lunch); village alternatives **Maddison's In The Valley** (158 Moss Vale Rd; 0436 443 618; Mon-Thu 6:30am-3pm, Fri-Sun 6:30am-4pm; 4.5/470; $20-40), **The Friendly Inn Hotel** (159 Moss Vale Rd; (02) 4465 1355; hotel 11am-10pm, bistro lunch 11:30-3pm; 4.2/1,719), **Valley Bliss Eatery** (Shop 2/146 Moss Vale Rd; (02) 4465 2949; Tue-Sun 8am-2pm; 4.8/102).
+- **Maps:** overall route (7 stops, ~340 km / 5h15 driving, verified 5h15 in Maps), morning map (Home -> breakfast -> Mannings -> Hampden, verified 2h07/147 km), afternoon map (Hampden -> The Lookout -> Red Rocks -> Bendeela -> Home, verified 3h11). All `avoid=tolls`.
+- **Images:** 12 images all verified 200, each with Google Images heading link and source link. No em dashes/en dashes; all '-'.
+- **Timeline:** depart 8:00; breakfast 9:15-10:00; Mannings 10:45-11:20; Hampden/village 11:40-12:25; lunch The Lookout 12:45-1:45; Red Rocks 2:00-2:45; Bendeela 3:20-7:15; home ~9:30 pm. Optional stay for sunset ~8:09 and leave ~8:20, home ~10:35.
+- **Note:** new file is independent of `Southern Highlands Trip.md`; user may want to choose one for 30 Dec.
