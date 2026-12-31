@@ -345,3 +345,18 @@ This file stores a persistent record of our conversations, decisions, preference
 - User asked to create/update all recurring preferences in a **single file** so they don't need to repeat them.
 - Created **`PREFERENCES.md`** as the single source of truth covering: travellers/home address, relaxed photography-first trip style, places scope (4-5 top places, optional extras marked), cheap/good food preferences, maps (`avoid=tolls`, start/end 7 Australia Ave), place detail format, free/low-cost parking, local photos + Google Images heading links, no em/en dashes, markdown format, commits/pushes and update to new repo URL `git@github.com:ujjaldey/Sydney-Trips.git`.
 - Also note: repo remote updated to `git@github.com:ujjaldey/Sydney-Trips.git` after GitHub rename.
+
+---
+
+## Session 14 - 2026-12-31 (Cronulla & Kurnell Day Trip for Fri 1 Jan 2027)
+- Created **`Cronulla & Kurnell Day Trip.md`** per `PREFERENCES.md`: 8:00 am start, home by ~2:50 pm (6 hr 50 min), photography-first, 5 stops, no tolls, under 100 km.
+- **Route / driving (Google Maps, avoid=tolls):** 7 Australia Ave -> Cronulla Park (29.9 km, 46 min) -> Darook Park (1.8 km, 4 min) -> Hungry Point Reserve (1.1 km, 3 min) -> Cape Solander (14.9 km, 22 min) -> home (39.0 km, 53 min). **Total ~87 km / ~2 hr 10 min.**
+- **Timeline:** 8:45-9:25 Cronulla Beach; 9:30-10:20 Darook Park (coffee + sandwiches, best relaxed spot); 10:25-11:10 Hungry Point Cliff Top Walk; 11:35-11:55 Cape Solander; 11:55-2:00 Cape Baily Lighthouse return (~6 km, 2 hr); home ~2:50.
+- **Parking findings (as of Dec 2026):**
+  - Cronulla Park car park: 117 spaces, free, 2-hour limit (max 4 hr) during restricted periods. Backup: Croydon Street car park, 474 spaces, 2/4 hr spaces (roof 4 hr), 5-10 min walk. North Cronulla beachfront 3 hr on weekends/public holidays. Residents' permit zones apply in some streets.
+  - Darook Park: no dedicated car park; free residential street parking on Darook Park Rd / Nicholson Pde; fills early.
+  - Hungry Point Reserve car park: 32 spaces, free, 4 hr limit; gate auto-locks each evening (summer ~8 pm, check sign).
+  - Cape Solander / Cape Baily: Kamay Botany Bay NP Kurnell area entry **$8 per vehicle per day**, covers both stops same day; coin/card machine or Park'nPay; park open 7 am-7:30 pm.
+- **Place details:** Darook Park has bubbler, toilet + MLAK toilet, no dogs on beach, stingrays in shallows, no fuel-fired BBQs. Hungry Point Cliff Top Walk ~500 m one way / 1 km return, 45 min, elevated suspended boardwalk, accessible viewing deck, seats/picnic table, no toilet on site. Cape Baily track 8 km return full (3 hr, Grade 2), lighthouse ~3 km one way from Cape Solander; no water/shade/toilets on track.
+- **Honest verdicts:** Voodoo Point = skip (advanced shore dive/surf break, rugged rock shelf, dangerous entry, unpatrolled, no facilities). Mushroom Rock = skip (off-track social-media rock feature, no formed track, fragile cliffs). Skylight Cave = closed by NPWS, do not enter.
+- **Photos:** saved 11 optimized local JPEGs in `images/cronulla-kurnell/` (Wikimedia Cronulla + Cape Baily Lighthouse; Sutherland Shire Council Darook Park + Hungry Point; NSW NPWS Cape Solander + Cape Baily track; Cronulla Life Darook Beach). All referenced with relative paths and credited. No em/en dashes.
