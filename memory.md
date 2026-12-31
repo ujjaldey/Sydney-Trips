@@ -338,3 +338,10 @@ This file stores a persistent record of our conversations, decisions, preference
   - **Kayak on Kangaroo River** (Kangaroo Valley Kayaks at Hampden Bridge, 0428 999 426; Hampden Bridge -> Bendeela 5 km one-way, min 2.5 hr, double $150 / single $75, 1.5 km small rapids, competent swimmers, 8+; flat-water Bendeela paddle min 2 hr, double $150/single $75/family canoe $150, novices/kids 5+, competent swimmers; Kangaroo Valley Safaris 2031 Moss Vale Rd, 7 days 8am-5pm, 02 4465 1502).
   - Optional extras have photos, Google Images links and Google Maps links; main plan remains 5 stops, home ~9:30 pm.
 - All photos local; no remote img tags; no em/en dashes.
+
+---
+
+## Session 13 - 2026-12-31 (Created canonical preferences file)
+- User asked to create/update all recurring preferences in a **single file** so they don't need to repeat them.
+- Created **`PREFERENCES.md`** as the single source of truth covering: travellers/home address, relaxed photography-first trip style, places scope (4-5 top places, optional extras marked), cheap/good food preferences, maps (`avoid=tolls`, start/end 7 Australia Ave), place detail format, free/low-cost parking, local photos + Google Images heading links, no em/en dashes, markdown format, commits/pushes and update to new repo URL `git@github.com:ujjaldey/Sydney-Trips.git`.
+- Also note: repo remote updated to `git@github.com:ujjaldey/Sydney-Trips.git` after GitHub rename.
