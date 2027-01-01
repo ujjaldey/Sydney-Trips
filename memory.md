@@ -394,3 +394,13 @@ This file stores a persistent record of our conversations, decisions, preference
 - **Driving:** overall route Home -> Highlands -> Friendly Inn -> Bendeela -> Golf -> Drawing Room Rocks -> Home = **~345 km / ~4 hr 59 min** (Google Maps, avoid=tolls). Legs: 100 km/1h18; 45.2 km/44m; 8.8 km/12m; 12 km/15m; 32.2 km/41m; 147 km/1h52. Under 400 km.
 - **Sun 2 Jan:** sunrise ~5:48 am, sunset ~8:10 pm, civil twilight ~8:38 pm. Forecast ~19-26C, partly cloudy, small shower chance, UV extreme.
 - **Refocused `Kangaroo Valley Day Trip.md`** (~210 lines, down from 264): only 3 main places with photos; optional table now contains Mannings Lookout, Hampden Bridge/village, The Lookout Cambewarra, Red Rocks Trig and kayaking. Kept breakfast/lunch with photos, compact sunset plan, practical notes and credits. No hour-by-hour table.
+
+---
+
+## Session 18 - 2027-01-01 (Added Mannings Lookout + Hampden Bridge back to main Kangaroo Valley plan)
+- User said removing all good places left only 3, not justified for a full day; asked to add some good places back on the trip, update the map, and give details/description/best photo/Google Images link for each.
+- **Main plan now has 5 places:** Mannings Lookout (10:37-11:12), Hampden Bridge & village (11:30-11:50), Bendeela (1:00-4:45), Kangaroo Valley Golf Course (5:00-6:15), Drawing Room Rocks sunset (~8:10). Must-sees Bendeela, Golf and Drawing Room Rocks retained; Mannings + Hampden are the two easy classics added back.
+- **Updated overall route:** Home -> Highlands Cafe -> Mannings Lookout -> Hampden Bridge -> Friendly Inn lunch -> Bendeela -> Golf Course -> Drawing Room Rocks -> Home = **~350 km / ~5 hr 08-10 min** (Google Maps, avoid=tolls). Morning and afternoon maps updated. Legs: 100km/1h18; 32.5km/32m; 14.9km/18m; 1.7km/2m; 8.8km/12m; 12km/15m; 32.2km/41m; 147km/1h52.
+- **Optional places still have full details, best photos and Google Images links:** The Lookout Cambewarra Mountain (lunch-with-view alternative), Red Rocks Trig (1km return walk), kayaking. They are not on the main driving map.
+- **Timing:** 8:00 depart; breakfast 9:20-10:05; Mannings 10:37-11:12; Hampden 11:30-11:50; lunch 12:00-12:50; Bendeela 1:00-4:45; Golf 5:00-6:15; Drawing Room trailhead ~6:55; sunset 8:10; home ~10:45-11:00.
+- All main and optional places have photos, descriptions, maps and Google Images links. `Kangaroo Valley Day Trip.md` is ~281 lines. Commit to follow.

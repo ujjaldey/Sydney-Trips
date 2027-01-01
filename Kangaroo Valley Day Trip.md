@@ -3,10 +3,10 @@
 > **Photography focus:** Landscape · People · Street
 > **Date:** Saturday 2 January 2027 (summer holiday weekend)
 > **Start / finish:** 7 Australia Ave, Sydney Olympic Park NSW 2127
-> **Departure:** 8:00 am · **Home:** ~10:45 pm (after sunset at Drawing Room Rocks)
-> **Route:** 7 Australia Ave → **The Highlands Classic Cafe, Mittagong** (breakfast) → **The Friendly Inn Hotel, Kangaroo Valley** (lunch) → **Bendeela Recreation Area** (relaxed riverside afternoon) → **Kangaroo Valley Golf Course** (kangaroos) → **Drawing Room Rocks** (sunset) → 7 Australia Ave
-> **Style:** Relaxed trip with only **three must-see places**: Bendeela, the golf course kangaroos and Drawing Room Rocks. Everything else is optional. No packed sightseeing list.
-> **Driving:** Toll-free route (all driving links use `avoid=tolls`) · **~345 km / ~5 hr total driving** - comfortably under 400 km
+> **Departure:** 8:00 am · **Home:** ~10:45-11:00 pm (after sunset at Drawing Room Rocks)
+> **Route:** 7 Australia Ave → **The Highlands Classic Cafe, Mittagong** (breakfast) → **Mannings Lookout** → **Hampden Bridge & Kangaroo Valley village** → **The Friendly Inn Hotel** (lunch) → **Bendeela Recreation Area** (relaxed riverside afternoon) → **Kangaroo Valley Golf Course** (kangaroos) → **Drawing Room Rocks** (sunset) → 7 Australia Ave
+> **Style:** Relaxed full-day loop with **five main places** - the three must-sees (Bendeela, the golf course kangaroos and Drawing Room Rocks) plus two easy classics on the way (Mannings Lookout and Hampden Bridge). Everything else is optional.
+> **Driving:** Toll-free route (all driving links use `avoid=tolls`) · **~350 km / ~5 hr 10 min total driving** - comfortably under 400 km
 > **Status:** Day plan - check weekend hours, NPWS alerts, BOM forecast and sunset conditions before leaving
 
 ---
@@ -20,7 +20,7 @@
 5. **Bendeela is day-use only for us - no camping booking needed.** Open 24 hours, free. Camping is busy in the holiday week, but day visitors can drive in, park, picnic and walk along the river. **Tallowa Dam is closed until mid-2027** - do not include it.
 6. **Summer conditions:** around **19-26°C, partly cloudy, small shower chance, UV extreme**, with possible afternoon storms. Carry 2 L water each, hat, sunscreen, insect repellent, closed shoes and a light rain jacket. If storms or heavy rain are forecast, skip Drawing Room Rocks - the clifftop is unfenced and slippery.
 
-**Key times at a glance:** 8:00 depart · 9:20-10:10 breakfast · 11:30-12:30 lunch · 12:45-4:45 Bendeela · 5:00-6:15 golf course · 6:55 Drawing Room Rocks trailhead · 8:10 sunset · ~10:45 home.
+**Key times at a glance:** 8:00 depart · 9:20-10:05 breakfast · 10:37-11:12 Mannings Lookout · 11:30-11:50 Hampden Bridge · 12:00-12:50 lunch · 1:00-4:45 Bendeela · 5:00-6:15 golf course · 6:55 Drawing Room Rocks trailhead · 8:10 sunset · ~10:45-11:00 home.
 
 ---
 
@@ -28,10 +28,12 @@
 
 1. [Maps & Driving](#maps--driving)
 2. [Sun & Sunset Plan](#sun--sunset-plan)
-3. [Three Must-See Places](#three-must-see-places)
-    1. [Bendeela Recreation Area](#1-bendeela-recreation-area)
-    2. [Kangaroo Valley Golf Course](#2-kangaroo-valley-golf-course)
-    3. [Drawing Room Rocks](#3-drawing-room-rocks)
+3. [Five Main Places](#five-main-places)
+    1. [Mannings Lookout](#1-mannings-lookout)
+    2. [Hampden Bridge & Kangaroo Valley village](#2-hampden-bridge--kangaroo-valley-village)
+    3. [Bendeela Recreation Area](#3-bendeela-recreation-area)
+    4. [Kangaroo Valley Golf Course](#4-kangaroo-valley-golf-course)
+    5. [Drawing Room Rocks](#5-drawing-room-rocks)
 4. [Breakfast & Lunch](#breakfast--lunch)
 5. [Optional Places - Only If You Want More](#optional-places---only-if-you-want-more)
 6. [Photography Opportunities](#photography-opportunities)
@@ -44,20 +46,22 @@
 
 _All driving links use **`avoid=tolls`**. Open on your phone → "Send to phone"._
 
-- **[🗺️ Overall route - breakfast, lunch, 3 must-see places](https://www.google.com/maps/dir/?api=1&origin=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&destination=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&travelmode=driving&avoid=tolls&waypoints=The+Highlands+Classic+Cafe%2C+6A+Bowral+Rd%2C+Mittagong+NSW+2575%7CThe+Friendly+Inn+Hotel%2C+159+Moss+Vale+Rd%2C+Kangaroo+Valley+NSW+2577%7CBendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577%7CKangaroo+Valley+Golf+and+Country+Retreat%2C+391+Mount+Scanzi+Rd%2C+Kangaroo+Valley+NSW+2577%7CDrawing+Room+Rocks+Bushwalk%2C+Brogers+Creek+NSW+2535)**
-  **~345 km / ~5 hr driving.** 7 Australia Ave → breakfast → lunch → Bendeela → golf course → Drawing Room Rocks → home.
-- **[🗺️ Morning map - Home → breakfast → lunch → Bendeela](https://www.google.com/maps/dir/?api=1&origin=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&destination=Bendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577&travelmode=driving&avoid=tolls&waypoints=The+Highlands+Classic+Cafe%2C+6A+Bowral+Rd%2C+Mittagong+NSW+2575%7CThe+Friendly+Inn+Hotel%2C+159+Moss+Vale+Rd%2C+Kangaroo+Valley+NSW+2577)**
+- **[🗺️ Overall route - breakfast, 5 main places](https://www.google.com/maps/dir/?api=1&origin=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&destination=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&travelmode=driving&avoid=tolls&waypoints=The+Highlands+Classic+Cafe%2C+6A+Bowral+Rd%2C+Mittagong+NSW+2575%7CMannings+Lookout%2C+Mannings+Lookout+Rd%2C+Fitzroy+Falls+NSW+2577%7CHampden+Bridge%2C+Kangaroo+Valley+NSW+2577%7CThe+Friendly+Inn+Hotel%2C+159+Moss+Vale+Rd%2C+Kangaroo+Valley+NSW+2577%7CBendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577%7CKangaroo+Valley+Golf+and+Country+Retreat%2C+391+Mount+Scanzi+Rd%2C+Kangaroo+Valley+NSW+2577%7CDrawing+Room+Rocks+Bushwalk%2C+Brogers+Creek+NSW+2535)**
+  **~350 km / ~5 hr 10 min driving.** 7 Australia Ave → breakfast → Mannings Lookout → Hampden Bridge → lunch → Bendeela → golf course → Drawing Room Rocks → home.
+- **[🗺️ Morning map - Home → breakfast → Mannings → Hampden Bridge → lunch → Bendeela](https://www.google.com/maps/dir/?api=1&origin=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&destination=Bendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577&travelmode=driving&avoid=tolls&waypoints=The+Highlands+Classic+Cafe%2C+6A+Bowral+Rd%2C+Mittagong+NSW+2575%7CMannings+Lookout%2C+Mannings+Lookout+Rd%2C+Fitzroy+Falls+NSW+2577%7CHampden+Bridge%2C+Kangaroo+Valley+NSW+2577%7CThe+Friendly+Inn+Hotel%2C+159+Moss+Vale+Rd%2C+Kangaroo+Valley+NSW+2577)**
 - **[🗺️ Afternoon map - Bendeela → golf course → Drawing Room Rocks → Home](https://www.google.com/maps/dir/?api=1&origin=Bendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577&destination=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&travelmode=driving&avoid=tolls&waypoints=Kangaroo+Valley+Golf+and+Country+Retreat%2C+391+Mount+Scanzi+Rd%2C+Kangaroo+Valley+NSW+2577%7CDrawing+Room+Rocks+Bushwalk%2C+Brogers+Creek+NSW+2535)**
 
 | Leg | Distance | Driving | Notes |
 |-----|----------|---------|-------|
 | 7 Australia Ave → The Highlands Classic Cafe | ~100 km | ~1 hr 18 min | Toll-free via Hume Mtwy/M31; breakfast. |
-| The Highlands Classic Cafe → The Friendly Inn Hotel | ~45 km | ~44 min | Via Moss Vale/Nowra Rd and Barrengarry Mountain. |
+| The Highlands Classic Cafe → Mannings Lookout | ~32.5 km | ~32 min | Via B73; last section unsealed Mannings Lookout Rd. |
+| Mannings Lookout → Hampden Bridge | ~14.9 km | ~18 min | Down Barrengarry Mountain into Kangaroo Valley. |
+| Hampden Bridge → The Friendly Inn Hotel | ~1.7 km | ~2 min | Lunch in the village. |
 | The Friendly Inn → Bendeela Recreation Area | ~8.8 km | ~12 min | Turn onto Bendeela Rd just before Hampden Bridge. |
 | Bendeela → Kangaroo Valley Golf Course | ~12 km | ~15 min | Via Bendeela Rd and Mount Scanzi Rd. |
 | Golf course → Drawing Room Rocks trailhead | ~32 km | ~41 min | Via Kangaroo Valley and Berry; allow extra for parking. |
 | Drawing Room Rocks → 7 Australia Ave | ~147 km | ~1 hr 52 min | After dark, toll-free; share the driving if possible. |
-| **Total** | **~345 km** | **~5 hr** | Google Maps estimate; add buffers for parking, photos and traffic. |
+| **Total** | **~350 km** | **~5 hr 10 min** | Google Maps estimate; add buffers for parking, photos and traffic. |
 
 ---
 
@@ -69,17 +73,54 @@ _All driving links use **`avoid=tolls`**. Open on your phone → "Send to phone"
 |---------|--------|-------------|---------------------|
 | ~5:48 am | ~8:10 pm | ~7:10-8:10 pm | ~8:38 pm |
 
+- **Easy morning classics - Mannings Lookout 10:37-11:12 am, Hampden Bridge 11:30-11:50 am.** Both are short, low-effort stops on the way to lunch and break up the drive without making the day feel rushed.
 - **Actual sunset - Drawing Room Rocks.** Arrive at the trailhead by **~6:55 pm**, walk up in daylight, watch the sun set over the Shoalhaven at **~8:10 pm**, then descend with a headtorch. This is the best sunset of the three.
 - **Golden-hour kangaroos - golf course, 5:00-6:15 pm.** Kangaroos graze the fairways in the late afternoon; this is a kangaroo stop, not the sunset stop. Leave by 6:15 pm for Drawing Room Rocks.
-- **Relaxed river afternoon - Bendeela, 12:45-4:45 pm.** Flat riverbank, grass, trees, shade and easy walking. Best light is warm late afternoon; we leave before dusk because sunset is at Drawing Room Rocks.
+- **Relaxed river afternoon - Bendeela, 1:00-4:45 pm.** Flat riverbank, grass, trees, shade and easy walking. Best light is warm late afternoon; we leave before dusk because sunset is at Drawing Room Rocks.
 
 > **If you want dusk wombats at Bendeela instead:** swap the plan - stay at Bendeela until sunset/dusk (~8:10 pm), then drive home (~2 hr 15 min, home ~10:45 pm) and save Drawing Room Rocks for another day. You cannot be at Bendeela and Drawing Room Rocks for sunset on the same evening.
 
 ---
 
-## Three Must-See Places
+## Five Main Places
 
-### 1. [Bendeela Recreation Area](https://www.google.com/search?tbm=isch&q=Bendeela+Recreation+Area+Kangaroo+Valley)
+### 1. [Mannings Lookout](https://www.google.com/search?tbm=isch&q=Mannings+Lookout+Kangaroo+Valley)
+
+**Mannings Lookout Rd, Morton National Park (off Nowra Rd, near Fitzroy Falls) · [NPWS page](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/mannings-lookout) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Mannings+Lookout+Mannings+Lookout+Rd+Fitzroy+Falls+NSW+2577)**
+
+<a href="https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/mannings-lookout"><img src="images/kangaroo-valley/mannings-lookout-view.jpg" width="400" alt="View from Mannings lookout, Morton National Park"></a>\
+_Photo: [NSW National Parks - Mannings lookout](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/mannings-lookout) (John Yurasek © DPIE) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Mannings+Lookout+Kangaroo+Valley)_
+
+<a href="https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/mannings-lookout"><img src="images/kangaroo-valley/mannings-lookout-platform.jpg" width="400" alt="Fenced lookout platform at Mannings lookout"></a>\
+_Photo: NSW National Parks (John Yurasek © DPIE) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Mannings+Lookout+platform)_
+
+- **Why go:** The classic Kangaroo Valley panorama - sandstone escarpments, forested valley floor and distant national parks. A quick, high-value stop on the way down Barrengarry Mountain.
+- **Walk:** ~100 m each way (10-15 min return), flat dirt track and a few stairs to a fenced lookout. Easy.
+- **Parking/access:** Unsealed Mannings Lookout Rd to the end; 2WD fine in dry weather. Small car park - do not block the turning circle. No fee.
+- **Photo:** Wide valley panorama, layered escarpments, platform railing with a person for scale, birds. Stay inside the fenced area - unmarked trails beyond have unfenced edges.
+- **Verdict:** ✅ Easy main stop - included because it adds big scenery for a short walk.
+
+---
+
+### 2. [Hampden Bridge & Kangaroo Valley village](https://www.google.com/search?tbm=isch&q=Hampden+Bridge+Kangaroo+Valley)
+
+**Hampden Bridge, Moss Vale Rd (B73), Kangaroo Valley NSW 2577 · [Visit Kangaroo Valley - Hampden Bridge](https://visitkangaroovalley.com.au/listing/hampden-bridge/) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Hampden+Bridge+Kangaroo+Valley+NSW+2577)**
+
+<a href="https://commons.wikimedia.org/wiki/File:Hampden_Bridge_KValley_2008.JPG"><img src="images/kangaroo-valley/hampden-bridge.jpg" width="400" alt="Hampden Bridge, Kangaroo Valley"></a>\
+_Photo: [Wikimedia Commons - Hampden Bridge, Kangaroo Valley](https://commons.wikimedia.org/wiki/File:Hampden_Bridge_KValley_2008.JPG) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Hampden+Bridge+Kangaroo+Valley)_
+
+<a href="https://commons.wikimedia.org/wiki/File:Kangaroo_Valley_High_Street.jpg"><img src="images/kangaroo-valley/kangaroo-valley-village.jpg" width="400" alt="Kangaroo Valley village high street"></a>\
+_Photo: [Wikimedia Commons - Kangaroo Valley High Street](https://commons.wikimedia.org/wiki/File:Kangaroo_Valley_High_Street.jpg) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Kangaroo+Valley+village+NSW)_
+
+- **Why go:** The 1898 single-span timber-decked suspension bridge with sandstone turrets is the valley icon, and it is right next to lunch in the village.
+- **Walk:** Park near the bridge/village, walk the pedestrian footway across the bridge and back (5-10 min), then wander the village for 10-15 min. Flat and easy.
+- **Parking:** Limited near the bridge and in the village - park once and walk. The Friendly Inn has a large car park for lunch.
+- **Photo/safety:** Bridge from the riverbank or road approach, sandstone turrets, side profile, village shopfronts. Stay on the footway - the bridge is single-lane live traffic.
+- **Verdict:** ✅ Easy main stop - iconic and only adds ~20 min.
+
+---
+
+### 3. [Bendeela Recreation Area](https://www.google.com/search?tbm=isch&q=Bendeela+Recreation+Area+Kangaroo+Valley)
 
 **Bendeela Rd, Kangaroo Valley NSW 2577 · [WaterNSW page](https://www.waternsw.com.au/nsw-dams/greater-sydney-dams/bendeela-recreation-area) · [Visit Kangaroo Valley listing](https://visitkangaroovalley.com.au/listing/bendeela/) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Bendeela+Recreation+Area+Bendeela+Rd+Kangaroo+Valley+NSW+2577)**
 
@@ -99,7 +140,7 @@ _Photo: [Visit Kangaroo Valley - Bendeela Recreation Area](https://visitkangaroo
 
 ---
 
-### 2. [Kangaroo Valley Golf Course](https://www.google.com/search?tbm=isch&q=Kangaroo+Valley+Golf+Course+kangaroos)
+### 4. [Kangaroo Valley Golf Course](https://www.google.com/search?tbm=isch&q=Kangaroo+Valley+Golf+Course+kangaroos)
 
 **391 Mount Scanzi Rd, Kangaroo Valley NSW 2577 · [Golf course gallery](https://kangaroovalleygolf.com.au/gallery/) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Kangaroo+Valley+Golf+and+Country+Retreat+391+Mount+Scanzi+Rd+Kangaroo+Valley+NSW+2577)**
 
@@ -115,7 +156,7 @@ _Photo: [Kangaroo Valley Golf & Country Retreat](https://kangaroovalleygolf.com.
 
 ---
 
-### 3. [Drawing Room Rocks](https://www.google.com/search?tbm=isch&q=Drawing+Room+Rocks+Berry+NSW)
+### 5. [Drawing Room Rocks](https://www.google.com/search?tbm=isch&q=Drawing+Room+Rocks+Berry+NSW)
 
 **Woodhill Mountain Rd, Brogers Creek NSW 2535 · [Walk My World guide](https://www.walkmyworld.com/posts/drawing-room-rocks) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Drawing+Room+Rocks+Bushwalk+Brogers+Creek+NSW+2535)**
 
@@ -160,15 +201,43 @@ _Photo: [The Friendly Inn Hotel](https://www.thefriendlyinnhotel.com) · [📷 G
 
 ## Optional Places - Only If You Want More
 
-_These are all good, but the day is deliberately built around only the three must-see places. Adding any of these makes the day longer or replaces a must-see stop. Skip them if you want the relaxed version._
+_These are worth it, but the main route already has five places. Adding any of these makes the day longer or swaps out a main stop. Skip them if you want the relaxed version._
 
-| Optional place | Why / time cost | Links |
-|----------------|-----------------|-------|
-| **Mannings Lookout** | Classic cliff-top Kangaroo Valley panorama; 100 m easy walk, 10-15 min, small unsealed car park. Adds ~1 hr to the morning; best if you leave breakfast earlier. | [NPWS](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/mannings-lookout) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Mannings+Lookout+Mannings+Lookout+Rd+Fitzroy+Falls+NSW+2577) · [Images](https://www.google.com/search?tbm=isch&q=Mannings+Lookout+Kangaroo+Valley) |
-| **Hampden Bridge & Kangaroo Valley village** | 1898 timber suspension bridge and village verandahs; 5-10 min walk across the footway, then 20-30 min in the village. Convenient before/after lunch, adds ~30-45 min. | [Visit KV](https://visitkangaroovalley.com.au/listing/hampden-bridge/) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Hampden+Bridge+Kangaroo+Valley+NSW+2577) · [Images](https://www.google.com/search?tbm=isch&q=Hampden+Bridge+Kangaroo+Valley) |
-| **The Lookout Cambewarra Mountain** | Huge Shoalhaven view with casual lunch, $20-40, weekend 9am-3pm; drive-up, no walk. Swaps out Friendly Inn lunch and adds ~40 min driving; good if you prefer a view with lunch. | [Visit KV](https://visitkangaroovalley.com.au/listing/the-lookout/) · [Google Maps](https://www.google.com/maps/search/?api=1&query=The+Lookout+Cambewarra+Mountain+182+Cambewarra+Lookout+Rd+Beaumont+NSW+2577) · [Images](https://www.google.com/search?tbm=isch&q=The+Lookout+Cambewarra+Mountain) |
-| **Red Rocks Trig walking track** | Short heathland walk, 1 km return, 20-40 min, rock platforms and valley view. Adds ~1 hr from the village/Bendeela and is best in daylight - not a sunset substitute for Drawing Room Rocks. | [NPWS](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/red-rocks-trig-walking-track) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Red+Rocks+Trig+walking+track+Red+Rocks+NSW+2577) · [Images](https://www.google.com/search?tbm=isch&q=Red+Rocks+Trig+walking+track+Kangaroo+Valley) |
-| **Kayak on the Kangaroo River** | 2.5-3 hr, book ahead with Kangaroo Valley Kayaks (Hampden Bridge, 0428 999 426); Hampden Bridge → Bendeela one-way or Bendeela flat-water paddle. Adds half a day and replaces Bendeela/golf - best as a separate trip. | [Website](https://kangaroovalleykayaks.com.au) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Kangaroo+Valley+Kayaks+Hampden+Bridge+Kangaroo+Valley+NSW+2577) · [Images](https://www.google.com/search?tbm=isch&q=Kangaroo+River+kayak+Kangaroo+Valley) |
+### [The Lookout Cambewarra Mountain](https://www.google.com/search?tbm=isch&q=The+Lookout+Cambewarra+Mountain)
+
+**182 Cambewarra Lookout Rd, Beaumont NSW 2577 · [Visit Kangaroo Valley - The Lookout](https://visitkangaroovalley.com.au/listing/the-lookout/) · [Google Maps](https://www.google.com/maps/search/?api=1&query=The+Lookout+Cambewarra+Mountain+182+Cambewarra+Lookout+Rd+Beaumont+NSW+2577)**
+
+<a href="https://visitkangaroovalley.com.au/listing/the-lookout/"><img src="images/kangaroo-valley/the-lookout-cambewarra.jpg" width="400" alt="View from The Lookout Cambewarra Mountain"></a>\
+_Photo: [Visit Kangaroo Valley - The Lookout](https://visitkangaroovalley.com.au/listing/the-lookout/) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=The+Lookout+Cambewarra+Mountain)_
+
+- **What/why:** Historic café and lookout on Cambewarra Mountain (since 1909) with a huge Shoalhaven panorama - green plains, river, hills and distant coast. It is the best lunch-with-a-view option if you want a bigger vista instead of the village pub.
+- **Details:** Casual menu, **$20-40**, 4.6★ (1,974 reviews). Weekend hours **9am-3pm** - call to confirm. On-site parking, no walk needed.
+- **Fit:** Swaps out lunch at The Friendly Inn (and Hampden Bridge village time) and adds ~40 min driving from Hampden Bridge; best if the view matters more than keeping the day short.
+- **Photo:** Wide Shoalhaven panorama, café deck and tables with the view, people pointing out landmarks, lunch still life.
+
+### [Red Rocks Trig walking track](https://www.google.com/search?tbm=isch&q=Red+Rocks+Trig+walking+track+Kangaroo+Valley)
+
+**Leebold Hill Rd, Red Rocks NSW 2577 · Cambewarra Range Nature Reserve · [NPWS page](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/red-rocks-trig-walking-track) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Red+Rocks+Trig+walking+track+Red+Rocks+NSW+2577)**
+
+<a href="https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/red-rocks-trig-walking-track"><img src="images/kangaroo-valley/red-rocks-trig.jpg" width="400" alt="Red Rocks Trig walking track, Cambewarra Range Nature Reserve"></a>\
+_Photo: [NSW National Parks - Red Rocks trig walking track](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/red-rocks-trig-walking-track) (Jacqueline Devereaux) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Red+Rocks+Trig+walking+track+Kangaroo+Valley)_
+
+- **What/why:** Short heathland walk across a sandstone plateau to the trig station, with views over Kangaroo Valley, Morton National Park, Budderoo National Park and Mount Moollattoo. Wildflowers, goannas and birds.
+- **Walk/details:** **1 km return, Grade 3, 20-40 min.** Gentle hills, no steps, hard-packed track with rock platforms and uneven final section. No water or toilets; no fee.
+- **Access/parking:** From Moss Vale Rd turn onto Leebold Hill Rd, follow ~5 km, turn right onto Red Rocks trig trail and follow ~500 m to the trailhead. Unsealed roads - 2WD fine in dry weather. Park at the trail intersection.
+- **Fit:** Adds ~1 hr from the village/Bendeela and is best in daylight - not a sunset substitute for Drawing Room Rocks. Use it if you prefer a short walk over the village lunch/extra driving.
+- **Photo:** Sandy track through heath, rock platforms, trig station, wide valley view, goannas on warm rocks.
+
+### [Kayak on the Kangaroo River](https://www.google.com/search?tbm=isch&q=Kangaroo+River+kayak+Kangaroo+Valley)
+
+**Kangaroo Valley Kayaks, office at Hampden Bridge · 0428 999 426 · [Website](https://kangaroovalleykayaks.com.au) · [Google Maps](https://www.google.com/maps/search/?api=1&query=Kangaroo+Valley+Kayaks+Hampden+Bridge+Kangaroo+Valley+NSW+2577)**
+
+<a href="https://visitkangaroovalley.com.au/listing/kangaroo-valley-kayak-safaris/"><img src="images/kangaroo-valley/kayak-kangaroo-river.jpg" width="400" alt="Kayaking on the Kangaroo River"></a>\
+_Photo: [Visit Kangaroo Valley - Kangaroo Valley Safaris](https://visitkangaroovalley.com.au/listing/kangaroo-valley-kayak-safaris/) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Kangaroo+River+kayak+Kangaroo+Valley)_
+
+- **What/why:** Relaxed way to see the river and wildlife from the water - kangaroos, water dragons and birdlife along the banks.
+- **Options:** Hampden Bridge → Bendeela one-way, 5 km, 1.5 km small rapids, min 2.5 hr, double $150 / single $75, shuttle back, confident swimmers, 8+. Or Bendeela/Lake Yarrunga flat-water paddle, min 2 hr, double $150 / single $75 / family canoe $150, novices and kids 5+, confident swimmers.
+- **Fit:** Adds 2.5-3 hr and needs booking - swaps out Bendeela/golf or makes a separate half-day. Check river conditions. Alternative: Kangaroo Valley Safaris, 2031 Moss Vale Rd, 7 days 8am-5pm, (02) 4465 1502.
 
 ---
 
@@ -176,8 +245,10 @@ _These are all good, but the day is deliberately built around only the three mus
 
 | Place | What to shoot | Best light / time |
 |-------|---------------|-------------------|
-| Breakfast - The Highlands Classic Cafe | Cafe interior, breakfast plates, coffee, Bowral Road storefront | 9:20-10:10 am |
-| Bendeela Recreation Area | River reflections, riverbank gums, grass and hills, kangaroos, picnic details | 12:45-4:45 pm, warm light late afternoon |
+| Breakfast - The Highlands Classic Cafe | Cafe interior, breakfast plates, coffee, Bowral Road storefront | 9:20-10:05 am |
+| Mannings Lookout | Valley panorama, layered escarpments, fenced platform, people for scale, birds | 10:37-11:12 am |
+| Hampden Bridge & village | Sandstone turrets, suspension cables, riverbank view, footway, verandahs | 11:30-11:50 am |
+| Bendeela Recreation Area | River reflections, riverbank gums, grass and hills, kangaroos, picnic details | 1:00-4:45 pm, warm light late afternoon |
 | Kangaroo Valley Golf Course | Kangaroo mobs on green fairways, valley and escarpment backdrop, long-lens wildlife | 5:00-6:15 pm |
 | Drawing Room Rocks | Tables-and-chairs rock formations, sunset over Shoalhaven, silhouettes, coastal plain, blue hour | 7:45-8:30 pm |
 
@@ -188,7 +259,7 @@ _These are all good, but the day is deliberately built around only the three mus
 ## Practical Notes & Packing
 
 - **Toll-free all day:** all driving links use `avoid=tolls`. Fuel up before leaving Sydney Olympic Park; Mittagong or Moss Vale are good top-up stops.
-- **Distance/time:** ~345 km total, ~5 hr driving; home ~10:45 pm. Share the drive home if possible - it is ~1 hr 52 min after dark from Drawing Room Rocks.
+- **Distance/time:** ~350 km total, ~5 hr 10 min driving; home ~10:45-11:00 pm. Share the drive home if possible - it is ~1 hr 52 min after dark from Drawing Room Rocks.
 - **Bendeela rules:** day use free, no booking; no pets, wood/charcoal fires or drones; portable gas barbecues allowed outside total fire bans. Stay 5 m from wildlife; never feed or chase wombats or kangaroos.
 - **Tallowa Dam closed:** closed until mid-2027 for road repairs - do not include it.
 - **Unsealed roads:** Woodhill Mountain Rd, Bendeela Rd and some Kangaroo Valley roads are unsealed in parts. 2WD fine in dry weather; slow down after rain.
@@ -203,8 +274,8 @@ _These are all good, but the day is deliberately built around only the three mus
 
 **Key sources:** [NPWS - alerts](https://www.nationalparks.nsw.gov.au/alerts) · [WaterNSW - Bendeela Recreation Area](https://www.waternsw.com.au/nsw-dams/greater-sydney-dams/bendeela-recreation-area) · [Visit Kangaroo Valley - Bendeela](https://visitkangaroovalley.com.au/listing/bendeela/) · [Kangaroo Valley Golf & Country Retreat](https://kangaroovalleygolf.com.au/) · [Walk My World - Drawing Room Rocks](https://www.walkmyworld.com/posts/drawing-room-rocks) · [The Highlands Classic Cafe](https://thehighlandsclassiccafe.com.au/) · [Station Coffee House](https://stationcoffeehouse.com.au) · [The Friendly Inn Hotel](https://www.thefriendlyinnhotel.com) · [NPWS - Mannings lookout](https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/mannings-lookout) · [Visit Kangaroo Valley - Hampden Bridge](https://visitkangaroovalley.com.au/listing/hampden-bridge/) · [Visit Kangaroo Valley - The Lookout](https://visitkangaroovalley.com.au/listing/the-lookout/) · [NPWS - Red Rocks trig](https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/red-rocks-trig-walking-track) · [Kangaroo Valley Kayaks](https://kangaroovalleykayaks.com.au) · [BOM - Southern Highlands forecast](http://www.bom.gov.au/nsw/forecasts/southernhighlands.shtml) · [NSW Live Traffic](https://www.livetraffic.com/)
 
-**Image credits (local copies in `images/kangaroo-valley/`):** The Highlands Classic Cafe · Visit Kangaroo Valley (Bendeela Recreation Area) · Kangaroo Valley Golf & Country Retreat · Walk My World (Drawing Room Rocks) · The Friendly Inn Hotel. Used for personal trip planning.
+**Image credits (local copies in `images/kangaroo-valley/`):** The Highlands Classic Cafe · NSW National Parks (Mannings lookout - John Yurasek © DPIE) · Hampden Bridge & Kangaroo Valley High Street via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hampden_Bridge_KValley_2008.JPG) · Visit Kangaroo Valley (Bendeela Recreation Area, The Lookout, Kangaroo Valley Safaris kayak) · Kangaroo Valley Golf & Country Retreat · Walk My World (Drawing Room Rocks) · The Friendly Inn Hotel · NSW National Parks (Red Rocks trig - Jacqueline Devereaux). Used for personal trip planning.
 
 ---
 
-> **Final note:** Leave **7 Australia Ave at 8:00 am**, breakfast at The Highlands Classic Cafe, lunch at The Friendly Inn, then the three must-see places: **Bendeela Recreation Area → Kangaroo Valley Golf Course → Drawing Room Rocks for the ~8:10 pm sunset**. Be at the Drawing Room Rocks trailhead by ~6:55 pm, bring a headtorch, and expect home around **10:45 pm**. It is a relaxed **~345 km** day, under 400 km and toll-free. Everything else is optional - skip it unless you want a bigger day.
+> **Final note:** Leave **7 Australia Ave at 8:00 am**, breakfast at The Highlands Classic Cafe, then **Mannings Lookout → Hampden Bridge → lunch at The Friendly Inn → Bendeela Recreation Area → Kangaroo Valley Golf Course → Drawing Room Rocks for the ~8:10 pm sunset**. Be at the Drawing Room Rocks trailhead by ~6:55 pm, bring a headtorch, and expect home around **10:45-11:00 pm**. It is a relaxed **~350 km** day, under 400 km and toll-free. The Lookout Cambewarra, Red Rocks Trig and kayaking are optional if you want an even bigger day.
