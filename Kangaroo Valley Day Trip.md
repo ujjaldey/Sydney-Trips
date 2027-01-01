@@ -3,27 +3,27 @@
 > **Photography focus:** Landscape · People · Street
 > **Date:** Saturday 2 January 2027 (summer holiday weekend)
 > **Start / finish:** 7 Australia Ave, Sydney Olympic Park NSW 2127
-> **Departure:** 8:00 am · **Home:** ~12:35-12:40 am (after sunset + night wombats at Bendeela + fuel stop; no dinner stop)
-> **Route:** 7 Australia Ave → **The Highlands Classic Cafe, Mittagong** (breakfast) → **Mannings Lookout** → **Hampden Bridge & Kangaroo Valley Kayaks** (kayak on the Kangaroo River) → **The Friendly Inn Hotel** (late lunch) → **Bendeela Recreation Area** (river relax) → **Kangaroo Valley Golf Course** (kangaroos at late afternoon) → **Drawing Room Rocks** (sunset) → **Bendeela Recreation Area** (wombats after dark, final stop) → **Shell Reddy Express Lidcombe** (petrol) → 7 Australia Ave
-> **Style:** Full-day photography and wildlife loop with **kayaking as a must-go**, **Mannings Lookout added back**, and **no dinner stop** - after the sunset we go to Bendeela for wombats, refuel near home and return. No Hampden Bridge village walk - Hampden Bridge is a quick photo at kayak check-in only. Main stops: **Mannings Lookout, Hampden Bridge + kayak, Bendeela, golf course, Drawing Room Rocks** (plus meals and fuel).
-> **Driving:** Toll-free route (all driving links use `avoid=tolls`) · **~385 km / ~6 hr 05 min total driving** - under 400 km
+> **Departure:** 8:00 am · **Home:** ~11:00-11:10 pm (Bendeela sunset + wombats final stop, then petrol; no dinner stop)
+> **Route:** 7 Australia Ave → **The Highlands Classic Cafe, Mittagong** (breakfast) → **Mannings Lookout** → **Hampden Bridge & Kangaroo Valley Kayaks** (kayak on the Kangaroo River) → **The Friendly Inn Hotel** (late lunch) → **Drawing Room Rocks** (late afternoon) → **Kangaroo Valley Golf Course** (kangaroos) → **Bendeela Recreation Area** (sunset + wombats, final stop) → **Shell Reddy Express Lidcombe** (petrol) → 7 Australia Ave
+> **Style:** Full-day photography and wildlife loop with **kayaking as a must-go** and **Mannings Lookout included**. **Drawing Room Rocks is visited before Bendeela**, in the late afternoon; **Bendeela is kept for sunset + wombats**. No Hampden Bridge village walk - quick photo at kayak check-in only. No dinner stop.
+> **Driving:** Toll-free route (all driving links use `avoid=tolls`) · **~370 km / ~5 hr 45 min total driving** - under 400 km
 > **Status:** Day plan - check weekend hours, NPWS alerts, BOM forecast and sunset conditions before leaving
 
 ---
 
 ## ⚠️ Know Before You Go
 
-> **🛶 Kayak must-go - book it first.** **Kangaroo Valley Kayaks**, office at **Hampden Bridge**, 0428 999 426, [book online](https://kangaroovalleykayaks.com.au). The **Hampden Bridge → Bendeela one-way adventure** takes a **minimum 2.5 hr**, including the minibus back from Bendeela to Hampden Bridge. Double kayak **$150**, single **$75**; competent swimmers required, children 8+. It includes 1.5 km of small rapids and 5 km of flat water. The calmer **Bendeela flat-water wildlife paddle** is min 2 hr, from $75 single / $150 double, good for novices - ask about timing and shuttle. Book the **11:30 am** slot and check river conditions. **Mannings Lookout is in**; there is no separate Hampden Bridge village walk - Hampden Bridge is a quick photo at kayak check-in.
+> **🛶 Kayak must-go - book it first.** **Kangaroo Valley Kayaks**, office at **Hampden Bridge**, 0428 999 426, [book online](https://kangaroovalleykayaks.com.au). The **Hampden Bridge → Bendeela one-way adventure** takes a **minimum 2.5 hr**, including the minibus back from Bendeela to Hampden Bridge. Double kayak **$150**, single **$75**; competent swimmers required, children 8+. It includes 1.5 km of small rapids and 5 km of flat water. The calmer **Bendeela flat-water wildlife paddle** is min 2 hr, from $75 single / $150 double, good for novices - ask about timing and shuttle. Book the **11:15 am** slot (or first available after 11:00) and check river conditions. **Mannings Lookout is in**; there is no separate Hampden Bridge village walk - Hampden Bridge is a quick photo at check-in.
 
-1. **Best for the actual sunset: Drawing Room Rocks.** It is a west-facing, unfenced clifftop above the Shoalhaven - the strongest sunset view of the three. **Kangaroos:** the golf course is a late-afternoon kangaroo stop, best around **5:15-6:30 pm** before sunset. **Wombats:** Bendeela is the place, but wombats are nocturnal - the right time is **after dark**. We visit Bendeela twice: a river relax in the afternoon, then return around **9:35 pm** after the sunset for a quiet torchlight wombat walk.
-2. **Evening timing - no dinner stop:** sunset at Drawing Room Rocks is **~8:10 pm**. Be at the trailhead by **~7:11 pm**, at the top by **~7:55 pm**, then descend with a headtorch by **~8:50 pm**. Drive **47 min** to Bendeela, arrive **~9:37 pm**, look for wombats until **~10:20 pm**, then drive **~2 hr 02 min** to Shell Lidcombe, refuel, and drive the last 1.5 km home - arrive around **12:35-12:40 am**. Bring headtorches for everyone and a red-light mode if you have one.
-3. **Drawing Room Rocks parking is tiny.** There is space for only about **2 cars** at the trailhead on Woodhill Mountain Rd. If full, park further down the road and walk up - allow extra time. On a Saturday sunset it may be busy; do not block the road or private gates.
-4. **Saturday 2 January means weekend hours and holiday crowds.** The Highlands Classic Cafe is open **7am-3pm**, Friendly Inn bistro lunch **11:30am-3pm**, and Shell Reddy Express Lidcombe is **24 hours**. There is **no dinner stop planned** - make the 2:05-2:50 pm Friendly Inn lunch your main meal and bring snacks/water for after sunset. Call the breakfast and lunch spots to confirm.
-5. **Bendeela is day-use only for us - no camping booking needed.** Open 24 hours, free. Camping is busy in the holiday week, but day visitors can drive in, park, picnic and walk along the river at any hour. For the night wombat stop, park at the **second toilet block** and walk down the little hill to the burrow area. **Tallowa Dam is closed until mid-2027** - do not include it.
-6. **Wildlife rules at night:** stay at least **5 m** away, never feed, chase or touch wombats or kangaroos, keep noise low, use a **red light** or low torch beam, and **no flash photography**. Wombats are wild and sightings are never guaranteed - move slowly, scan the grass edges and give them space.
-7. **Summer conditions and long day:** around **19-26°C, partly cloudy, small shower chance, UV extreme**, possible afternoon storms. Carry 2 L water each, hat, sunscreen, insect repellent, closed shoes, light rain jacket and headtorches. The drive home after midnight is long - share it if possible. If storms are forecast, skip Drawing Room Rocks. If you want an earlier night, skip the after-sunset Bendeela wombat stop and drive straight home (home ~10:35-10:45 pm).
+1. **Sunset is now at Bendeela, and Drawing Room Rocks is before it.** Bendeela is the relaxed river sunset + wombat stop (sunset ~8:10 pm, wombats from dusk). Drawing Room Rocks is visited in the **late afternoon (3:15-5:05 pm)** so you can reach Bendeela by ~7:05 pm. Golf course kangaroos are late afternoon **5:45-6:50 pm**, between the two.
+2. **Evening timing - no dinner stop:** leave Drawing Room Rocks by ~5:05 pm, reach the golf course ~5:45 pm, leave by ~6:50 pm, reach **Bendeela ~7:05 pm**. Watch the sunset at **8:10 pm** and look for wombats from dusk until **~8:45 pm**. Then drive **~2 hr 02 min** to Shell Lidcombe, refuel, and drive the last 1.5 km home - arrive around **11:00-11:10 pm**. Bring headtorches and a red-light mode.
+3. **Drawing Room Rocks parking is tiny.** There is space for only about **2 cars** at the trailhead on Woodhill Mountain Rd. If full, park further down the road and walk up - allow extra time. Do not block the road or private gates.
+4. **Saturday 2 January means weekend hours and holiday crowds.** The Highlands Classic Cafe is open **7am-3pm**, Friendly Inn bistro lunch **11:30am-3pm**, Shell Reddy Express Lidcombe **24 hours**. **No dinner stop planned** - make the 1:50-2:35 pm Friendly Inn lunch your main meal and bring snacks/water. Call the breakfast and lunch spots to confirm.
+5. **Bendeela is day-use only for us - no camping booking needed.** Open 24 hours, free. Camping is fully booked 26 Dec-2 Jan, but day visitors can drive in, park, picnic and walk along the river. For the wombat stop, park at the **second toilet block** and walk down the little hill to the burrow area. **Tallowa Dam is closed until mid-2027** - do not include it.
+6. **Wildlife rules:** stay at least **5 m** away, never feed, chase or touch wombats or kangaroos, keep noise low, use a **red light** or low torch beam, and **no flash photography**. Wombats are wild and sightings are never guaranteed - move slowly, scan the grass edges and give them space.
+7. **Summer conditions:** around **19-26°C, partly cloudy, small shower chance, UV extreme**, possible afternoon storms. Carry 2 L water each, hat, sunscreen, insect repellent, closed shoes, light rain jacket and headtorches. If storms are forecast, skip Drawing Room Rocks. The drive home after 10:45 pm is long - share it if possible.
 
-**Key times at a glance:** 8:00 depart · 9:20-10:00 breakfast · 10:32-10:55 Mannings Lookout · 11:13-11:30 Hampden Bridge + kayak check-in · 11:30-2:00 kayak · 2:05-2:50 late lunch · 3:02-5:00 Bendeela · 5:15-6:30 golf course kangaroos · 7:11 Drawing Room Rocks trailhead · 8:10 sunset · 9:37-10:20 Bendeela wombats · 12:20-12:30 Shell petrol · ~12:35-12:40 am home.
+**Key times at a glance:** 8:00 depart · 9:18-9:50 breakfast · 10:22-10:45 Mannings Lookout · 11:03-11:15 Hampden Bridge + kayak check-in · 11:15-1:45 kayak · 1:50-2:35 late lunch · 3:15-5:05 Drawing Room Rocks · 5:45-6:50 golf course kangaroos · 7:05-8:45 Bendeela sunset + wombats · 10:47-10:57 Shell petrol · ~11:00-11:10 pm home.
 
 ---
 
@@ -48,26 +48,25 @@
 
 ## Maps & Driving
 
-_All driving links use **`avoid=tolls`**. Two routes: **Map 1** is the recommended timed plan with major options; **Map 2** is the all-options reference route, which is too much for one day with the kayak._
+_All driving links use **`avoid=tolls`**. **Map 1** is the recommended timed plan with major options; **Map 2** is the all-options reference route, which is too much for one day with the kayak._
 
-- **🗺️ Map 1 - Route with major options (recommended, includes Mannings + kayak):** [Open route](https://www.google.com/maps/dir/?api=1&origin=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&destination=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&travelmode=driving&avoid=tolls&waypoints=The+Highlands+Classic+Cafe%2C+6A+Bowral+Rd%2C+Mittagong+NSW+2575%7CMannings+Lookout%2C+Mannings+Lookout+Rd%2C+Fitzroy+Falls+NSW+2577%7CHampden+Bridge%2C+Kangaroo+Valley+NSW+2577%7CBendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577%7CKangaroo+Valley+Golf+and+Country+Retreat%2C+391+Mount+Scanzi+Rd%2C+Kangaroo+Valley+NSW+2577%7CDrawing+Room+Rocks+Bushwalk%2C+Brogers+Creek+NSW+2535%7CBendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577%7CShell+Reddy+Express+Lidcombe%2C+18+Parramatta+Rd%2C+Lidcombe+NSW+2141)
-  **~385 km / ~6 hr 05 min.** Home → Highlands breakfast → Mannings Lookout → Hampden Bridge + kayak on the Kangaroo River → late lunch at The Friendly Inn → Bendeela → golf course → Drawing Room Rocks sunset → **Bendeela (final stop, wombats after dark)** → Shell petrol → home. No dinner stop.
-- **🗺️ Map 2 - Route with all options (reference only):** [Open route](https://www.google.com/maps/dir/?api=1&origin=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&destination=Shell+Reddy+Express+Lidcombe%2C+18+Parramatta+Rd%2C+Lidcombe+NSW+2141&travelmode=driving&avoid=tolls&waypoints=Mannings+Lookout%2C+Mannings+Lookout+Rd%2C+Fitzroy+Falls+NSW+2577%7CHampden+Bridge%2C+Kangaroo+Valley+NSW+2577%7CThe+Lookout+Cambewarra+Mountain%2C+182+Cambewarra+Lookout+Rd%2C+Beaumont+NSW+2577%7CRed+Rocks+Trig+walking+track%2C+Red+Rocks+NSW+2577%7CBendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577%7CKangaroo+Valley+Golf+and+Country+Retreat%2C+391+Mount+Scanzi+Rd%2C+Kangaroo+Valley+NSW+2577%7CDrawing+Room+Rocks+Bushwalk%2C+Brogers+Creek+NSW+2535%7CBendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577)
-  **~419 km to Shell + 1.5 km home = ~421 km / ~6 hr 56 min.** Adds **The Lookout Cambewarra Mountain** and **Red Rocks Trig**. It does not include time for the 2.5 hr kayak, meal stops or sunset/wombat waits. With kayaking now a must, this all-options route is **too much for one day** - use it only as a reference or spread over two days.
+- **🗺️ Map 1 - Route with major options (recommended: Mannings + kayak + Drawing before Bendeela sunset):** [Open route](https://www.google.com/maps/dir/?api=1&origin=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&destination=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&travelmode=driving&avoid=tolls&waypoints=The+Highlands+Classic+Cafe%2C+6A+Bowral+Rd%2C+Mittagong+NSW+2575%7CMannings+Lookout%2C+Mannings+Lookout+Rd%2C+Fitzroy+Falls+NSW+2577%7CHampden+Bridge%2C+Kangaroo+Valley+NSW+2577%7CThe+Friendly+Inn+Hotel%2C+159+Moss+Vale+Rd%2C+Kangaroo+Valley+NSW+2577%7CDrawing+Room+Rocks+Bushwalk%2C+Brogers+Creek+NSW+2535%7CKangaroo+Valley+Golf+and+Country+Retreat%2C+391+Mount+Scanzi+Rd%2C+Kangaroo+Valley+NSW+2577%7CBendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577%7CShell+Reddy+Express+Lidcombe%2C+18+Parramatta+Rd%2C+Lidcombe+NSW+2141)
+  **~370 km / ~5 hr 45 min.** Home → Highlands breakfast → Mannings Lookout → Hampden Bridge + kayak on the Kangaroo River → late lunch at The Friendly Inn → **Drawing Room Rocks (late afternoon)** → golf course kangaroos → **Bendeela (sunset + wombats, final stop)** → Shell petrol → home.
+- **🗺️ Map 2 - Route with all options (reference only):** [Open route](https://www.google.com/maps/dir/?api=1&origin=7+Australia+Ave%2C+Sydney+Olympic+Park+NSW+2127&destination=Shell+Reddy+Express+Lidcombe%2C+18+Parramatta+Rd%2C+Lidcombe+NSW+2141&travelmode=driving&avoid=tolls&waypoints=Mannings+Lookout%2C+Mannings+Lookout+Rd%2C+Fitzroy+Falls+NSW+2577%7CHampden+Bridge%2C+Kangaroo+Valley+NSW+2577%7CThe+Lookout+Cambewarra+Mountain%2C+182+Cambewarra+Lookout+Rd%2C+Beaumont+NSW+2577%7CRed+Rocks+Trig+walking+track%2C+Red+Rocks+NSW+2577%7CDrawing+Room+Rocks+Bushwalk%2C+Brogers+Creek+NSW+2535%7CKangaroo+Valley+Golf+and+Country+Retreat%2C+391+Mount+Scanzi+Rd%2C+Kangaroo+Valley+NSW+2577%7CBendeela+Recreation+Area%2C+Bendeela+Rd%2C+Kangaroo+Valley+NSW+2577)
+  **~395 km to Shell + 1.5 km home = ~396.5 km / ~6 hr 17 min.** Adds **The Lookout Cambewarra Mountain** and **Red Rocks Trig**. It does not include time for the 2.5 hr kayak, meal stops or sunset/wombat waits. With kayaking now a must, this all-options route is **too much for one day** - use it only as a reference or spread over two days.
 
 | Leg (major-options route with kayak) | Distance | Driving | Notes |
 |-----|----------|---------|-------|
-| 7 Australia Ave → The Highlands Classic Cafe | ~100 km | ~1 hr 18 min | Toll-free via Hume Mtwy/M31; breakfast 9:20-10:00. |
-| The Highlands Classic Cafe → Mannings Lookout | ~32.5 km | ~32 min | Via B73; last section unsealed. Arrive ~10:32. |
-| Mannings Lookout → Hampden Bridge / kayak office | ~14.9 km | ~18 min | Down Barrengarry Mountain; arrive ~11:13. |
-| Hampden Bridge → The Friendly Inn Hotel | ~1.7 km | ~2 min | After kayak shuttle back; late lunch 2:05-2:50 pm. |
-| The Friendly Inn → Bendeela Recreation Area | ~8.8 km | ~12 min | Riverside relax 3:02-5:00 pm. |
-| Bendeela → Kangaroo Valley Golf Course | ~12 km | ~15 min | Kangaroos 5:15-6:30 pm. |
-| Golf course → Drawing Room Rocks trailhead | ~32 km | ~41 min | Arrive ~7:11 pm for the 8:10 pm sunset. |
-| Drawing Room Rocks → Bendeela Recreation Area | ~36.4 km | ~47 min | After the sunset descent; final stop, wombats ~9:37-10:20 pm. |
+| 7 Australia Ave → The Highlands Classic Cafe | ~100 km | ~1 hr 18 min | Toll-free via Hume Mtwy/M31; breakfast 9:18-9:50. |
+| The Highlands Classic Cafe → Mannings Lookout | ~32.5 km | ~32 min | Via B73; last section unsealed. Arrive ~10:22. |
+| Mannings Lookout → Hampden Bridge / kayak office | ~14.9 km | ~18 min | Down Barrengarry Mountain; arrive ~11:03. |
+| Hampden Bridge → The Friendly Inn Hotel | ~1.7 km | ~2 min | After kayak shuttle back; late lunch 1:50-2:35 pm. |
+| The Friendly Inn → Drawing Room Rocks trailhead | ~27.6 km | ~35 min | Via Kangaroo Valley Rd; arrive ~3:15 pm. |
+| Drawing Room Rocks → Kangaroo Valley Golf Course | ~32.2 km | ~40 min | Late-afternoon walk first; kangaroos 5:45-6:50 pm. |
+| Golf course → Bendeela Recreation Area | ~12 km | ~15 min | Arrive ~7:05 pm for sunset at 8:10 + wombats. |
 | Bendeela → Shell Reddy Express Lidcombe | ~150 km | ~2 hr 02 min | 24-hour petrol station, 1.5 km from home. |
 | Shell → 7 Australia Ave | ~1.5 km | ~4 min | Top up and drive the last 1.5 km home. |
-| **Total** | **~385 km** | **~6 hr 05 min** | Google Maps Map 1 estimate; under 400 km. |
+| **Total** | **~370 km** | **~5 hr 45 min** | Google Maps Map 1 estimate; under 400 km. |
 
 ---
 
@@ -79,15 +78,15 @@ _All driving links use **`avoid=tolls`**. Two routes: **Map 1** is the recommend
 |---------|--------|-------------|---------------------|
 | ~5:48 am | ~8:10 pm | ~7:10-8:10 pm | ~8:38 pm |
 
-- **Mannings Lookout - 10:32-10:55 am.** Quick 100 m walk to the fenced valley panorama before descending to Hampden Bridge.
-- **Kayak - Hampden Bridge → Bendeela, 11:30 am-2:00 pm.** Book the 11:30 slot; check in at Hampden Bridge office ~11:13-11:30. Hampden Bridge is a quick photo at check-in only - no separate village walk.
-- **River relax - Bendeela, 3:02-5:00 pm.** After late lunch, an hour or two by the river. We leave for the kangaroos and return after sunset for wombats.
-- **Kangaroos - golf course, 5:15-6:30 pm.** Kangaroos graze the fairways in the late afternoon. Leave by 6:30 pm for the 41-min drive to Drawing Room Rocks.
-- **Actual sunset - Drawing Room Rocks.** Arrive at the trailhead by **~7:11 pm**, walk up in daylight, watch the sun set over the Shoalhaven at **~8:10 pm**, then descend with a headtorch by ~8:50 pm.
-- **Wombats after dark - return to Bendeela, final stop, ~9:37-10:20 pm.** Wombats are nocturnal; after dark is the right time. Park at the second toilet block and walk down to the burrow area. Red light, no flash, stay 5 m away.
-- **Petrol before home - Shell Reddy Express Lidcombe, 24 hours, 1.5 km from home.** Arrive ~12:20-12:30 am, refuel, then drive the last 1.5 km - home ~12:35-12:40 am.
+- **Mannings Lookout - 10:22-10:45 am.** Quick 100 m walk to the fenced valley panorama before descending to Hampden Bridge.
+- **Kayak - Hampden Bridge → Bendeela, 11:15 am-1:45 pm.** Check in at Hampden Bridge ~11:03-11:15. Hampden Bridge is a quick photo at check-in only - no separate village walk.
+- **Late lunch - The Friendly Inn, 1:50-2:35 pm.** Main meal of the day; no dinner stop.
+- **Drawing Room Rocks - 3:15-5:05 pm.** Visit **before** Bendeela, in the late afternoon: 3:15-4:00 climb, photos on the rocks, descend by ~5:05 pm. This is not the sunset - the clifftop light is still good and it avoids a late-night wombat stop.
+- **Kangaroos - golf course, 5:45-6:50 pm.** Late-afternoon kangaroos on the fairways, then drive 15 min to Bendeela.
+- **Sunset at Bendeela - 7:05-8:45 pm.** Arrive ~7:05 pm, find a spot by the river for the **8:10 pm sunset**, and watch for wombats emerging from dusk. This is the final stop of the day.
+- **Petrol before home - Shell Reddy Express Lidcombe, 24 hours, 1.5 km from home.** Leave Bendeela ~8:45 pm, arrive ~10:47 pm, refuel, then drive the last 1.5 km - home ~11:00-11:10 pm.
 
-> **No dinner stop:** after the sunset we go straight to Bendeela for wombats, then refuel and head home. Make the 2:05-2:50 pm lunch at The Friendly Inn your main meal and bring snacks/water for after sunset. If you want an earlier night, skip the after-sunset Bendeela wombat stop and drive straight home after Drawing Room Rocks (home ~10:35-10:45 pm).
+> **Why Drawing Room Rocks before Bendeela?** After the 8:10 pm sunset it is dark, and the Drawing Room Rocks clifftop walk has unfenced edges and a rough track - not a place to start after dark. Doing it in the late afternoon means you reach Bendeela in daylight, catch the sunset there and see wombats at dusk. Bendeela is a calm river sunset; Drawing Room Rocks remains the stronger clifftop panorama, just not at sunset in this version.
 
 ---
 
@@ -123,7 +122,7 @@ _Photo: [Visit Kangaroo Valley - Kangaroo Valley Safaris](https://visitkangaroov
 
 - **Why go:** The 1898 timber-decked suspension bridge is the valley icon and the kayak launch point is right beside it. **Kayaking is now a must-go** - it is the best way to see the river, wildlife and sandstone banks from the water.
 - **Kayak (book first):** **Hampden Bridge → Bendeela one-way adventure** - 5 km, includes 1.5 km of small rapids then flat water; **minimum 2.5 hr including the minibus back to Hampden Bridge**. Double **$150**, single **$75**; competent swimmers required, children 8+. The calmer **Bendeela / Lake Yarrunga flat-water wildlife paddle** is min 2 hr, $75 single / $150 double / $150 family canoe, good for novices and kids 5+; ask about shuttle timing. Book the first slot after **11:00 am**; check river conditions.
-- **Timing in this plan:** Arrive Hampden Bridge **~10:50 am**, quick bridge photos and kayak check-in **10:50-11:15**, paddle **11:15 am-1:45 pm** (minibus back to Hampden), then drive 2 min to The Friendly Inn for a late lunch.
+- **Timing in this plan:** Arrive Hampden Bridge **~11:03 am**, quick bridge photos and kayak check-in **11:03-11:15**, paddle **11:15 am-1:45 pm** (minibus back to Hampden), then drive 2 min to The Friendly Inn for a late lunch ~1:50-2:35 pm.
 - **Parking:** Park at the kayak office/Hampden Bridge area; the Friendly Inn has a large car park for lunch. Limited parking near the bridge - arrive early.
 - **Photo/safety:** Bridge from the riverbank or road approach; on the water, dry bag for the camera, quick-dry clothes and water shoes. Stay on the footway when crossing the bridge - single-lane live traffic. Follow the kayak operator's safety briefing and river conditions.
 - **Verdict:** ✅ Must-go - the big activity of the day. Mannings Lookout is back in the morning; there is no separate Hampden Bridge village walk, just a quick photo at kayak check-in.
@@ -140,13 +139,13 @@ _Photo: [Visit Kangaroo Valley - Bendeela Recreation Area](https://visitkangaroo
 <a href="https://visitkangaroovalley.com.au/listing/bendeela/"><img src="images/kangaroo-valley/bendeela-wombats.jpg" width="400" alt="Wombats at Bendeela Recreation Area"></a>\
 _Photo: [Visit Kangaroo Valley - Bendeela Recreation Area](https://visitkangaroovalley.com.au/listing/bendeela/) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Bendeela+Recreation+Area+wombats)_
 
-- **Why go:** Free, rustic recreation area on the Kangaroo River arm of Lake Yarrunga - wide open grass, huge riverbank trees, rugged hills and calm water. The best place to slow down, spread a picnic rug and spend a few unhurried hours.
-- **What to do:** Picnic lunch/snacks, short flat riverbank wander, photos under the gums, watch kangaroos on the grass and birds on the water. Bring a rug, water and sun protection - shade is best near the trees.
+- **Why go:** Free, rustic recreation area on the Kangaroo River arm of Lake Yarrunga - wide open grass, huge riverbank trees, rugged hills and calm water. **This is now the sunset + wombat stop**: arrive ~7:05 pm for the 8:10 pm river sunset and stay for wombats emerging at dusk.
+- **What to do:** Find a spot on the grass or riverbank for sunset, then walk the grass edges and the burrow area at dusk. Bring a rug, red-light torch, water and insect repellent.
 - **Facilities:** Open **24 hours**, free; drinking water, toilets, bins and canoe launching. No power to picnic grounds; no pets, wood/charcoal fires or drones. Portable gas barbecues allowed outside total fire bans.
-- **Wildlife:** Kangaroos are often on the grass and river flats. Wombats are nocturnal - we return **after dark (~9:37-10:20 pm)** for the wombat walk. At night park at the **second toilet block**, walk down the little hill to the burrow area and scan the grass edges. Stay at least 5 m away, never feed or chase them, keep noise low and use a red light or low beam - no flash.
+- **Wildlife:** Kangaroos are often on the grass and river flats. Wombats emerge from dusk (~7:10-8:10 pm) and are active after dark. We stay until ~8:45 pm. Park at the **second toilet block**, walk down the little hill to the burrow area and scan the grass edges. Stay at least 5 m away, never feed or chase them, keep noise low and use a red light or low beam - no flash.
 - **Access:** Turn onto Bendeela Rd just before Hampden Bridge, then ~7 km to the grounds. Parking on site. **Tallowa Dam is closed until mid-2027** - do not try to visit.
-- **Photo:** Daytime river reflections, riverbank gums, golden-green grass, distant hills and kangaroos. After dark: wombats on the grass, only from a respectful distance with a red light.
-- **Verdict:** ✅ Must-go - the relaxed daytime river stop and the night wombat stop.
+- **Photo:** Sunset over the river, silhouetted riverbank gums, reflections, kangaroos on the grass, wombats at dusk from a respectful distance with a red light.
+- **Verdict:** ✅ Must-go - final stop for sunset and wombats.
 
 ---
 
@@ -157,9 +156,9 @@ _Photo: [Visit Kangaroo Valley - Bendeela Recreation Area](https://visitkangaroo
 <a href="https://kangaroovalleygolf.com.au/gallery/"><img src="images/kangaroo-valley/golf-course-kangaroos.jpg" width="400" alt="Kangaroo Valley Golf Course fairways"></a>\
 _Photo: [Kangaroo Valley Golf & Country Retreat](https://kangaroovalleygolf.com.au/gallery/) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Kangaroo+Valley+Golf+Course+kangaroos)_
 
-- **Why go:** The green fairways attract **large mobs of eastern grey kangaroos** - one of the most reliable places in Kangaroo Valley to see them. They are most active early morning and late afternoon, so we visit **5:15-6:30 pm**.
+- **Why go:** The green fairways attract **large mobs of eastern grey kangaroos** - one of the most reliable places in Kangaroo Valley to see them. They are most active early morning and late afternoon, so we visit **5:45-6:50 pm**.
 - **How to visit unobtrusively:** From Hampden Bridge follow **Mount Scanzi Rd** for ~3-4 km. Just before the golf course entrance, take the **sharp left onto the very quiet no-through road** that loops above the course. Drive slowly along the road, stay in or near the car, keep noise low and do not enter fairways or approach the kangaroos.
-- **Timing:** This is a **late-afternoon kangaroo stop**, not the actual sunset. Leave by **6:30 pm** for the 41-minute drive to Drawing Room Rocks.
+- **Timing:** This is a **late-afternoon kangaroo stop** before the Bendeela sunset. Leave by **6:50 pm** for the 15-minute drive to Bendeela; arrive ~7:05 pm.
 - **Parking:** Roadside on the quiet no-through road; do not block driveways, gates or the golf course entrance.
 - **Photo:** Kangaroo mobs on green fairways, valley and escarpment backdrop, long lens for wildlife, late-afternoon light. Do not use a drone or flash.
 - **Verdict:** ✅ Must-go - the best wildlife stop of the day.
@@ -173,13 +172,13 @@ _Photo: [Kangaroo Valley Golf & Country Retreat](https://kangaroovalleygolf.com.
 <a href="https://www.walkmyworld.com/posts/drawing-room-rocks"><img src="images/kangaroo-valley/drawing-room-rocks.jpg" width="400" alt="Drawing Room Rocks at sunset, Berry NSW"></a>\
 _Photo: [Walk My World - Drawing Room Rocks](https://www.walkmyworld.com/posts/drawing-room-rocks) · [📷 Google Images](https://www.google.com/search?tbm=isch&q=Drawing+Room+Rocks+Berry+NSW)_
 
-- **Why go:** The best actual sunset of the three. Rock formations that look like tables and chairs sit on an open clifftop with wide views over the Shoalhaven, farmland, Seven Mile Beach and the escarpment. It is a genuinely spectacular late-day photography spot.
-- **Walk:** **3 km return, ~188 m climb, 1-1.5 hr**, Grade 3-4 moderate. The first 200 m is steep, then rough underfoot in places with tree roots, rocks and eroded sections. Allow **~45 min up** and **~35-40 min down** in the dark.
-- **Parking:** No formal car park - space for only about **2 cars** at the trailhead. If full, park further down Woodhill Mountain Rd and walk up; allow extra time at sunset on a Saturday.
-- **Sunset plan:** Arrive trailhead **~7:11 pm**, start walking by **7:15 pm**, reach the rocks by **~7:55 pm**, sunset **~8:10 pm**, descend with a headtorch from ~8:15 pm and reach the car by **~8:50 pm**. Then drive 47 min to Bendeela for the final wombat stop and ~2 hr 02 min to the Shell petrol station before home - home ~12:35-12:40 am.
-- **Safety:** The clifftop rock platform is **unfenced with sheer drops**. Keep well back from the edge, especially in wind or wet weather. Bring a **headtorch**, closed shoes with grip, water and a light jacket. Skip if thunderstorms or heavy rain are forecast.
-- **Photo:** Tables-and-chairs rock formations, sunset over the Shoalhaven, silhouettes, wide coastal plain and escarpment, blue-hour sky. Tripod useful; avoid standing near the edge for a selfie.
-- **Verdict:** ✅ Must-go - plan the whole day around this sunset.
+- **Why go:** The best clifftop view of the day. Rock formations that look like tables and chairs sit on an open clifftop with wide views over the Shoalhaven, farmland, Seven Mile Beach and the escarpment. **In this plan we visit in the late afternoon, not at sunset** - Bendeela is kept for sunset and wombats so you finish earlier.
+- **Walk:** **3 km return, ~188 m climb, 1-1.5 hr**, Grade 3-4 moderate. The first 200 m is steep, then rough underfoot in places with tree roots, rocks and eroded sections. Allow **~45 min up** and **~35-40 min down**.
+- **Parking:** No formal car park - space for only about **2 cars** at the trailhead. If full, park further down Woodhill Mountain Rd and walk up; allow extra time.
+- **Late-afternoon plan:** Arrive trailhead **~3:15 pm**, start walking by **3:20 pm**, reach the rocks **~4:00 pm**, photos until ~4:30 pm, descend and reach the car by **~5:05 pm**. Then drive 40 min to the golf course for the late-afternoon kangaroos.
+- **Safety:** The clifftop rock platform is **unfenced with sheer drops**. Keep well back from the edge, especially in wind or wet weather. Bring water, closed shoes with grip and a light jacket. Skip if thunderstorms or heavy rain are forecast. You are descending in daylight, so no headtorch needed for this walk.
+- **Photo:** Tables-and-chairs rock formations, wide coastal plain and escarpment, afternoon light and blue sky. Tripod useful; avoid standing near the edge for a selfie.
+- **Verdict:** ✅ Must-go - do it before Bendeela, in the late afternoon.
 
 ---
 
@@ -218,7 +217,7 @@ _No dinner stop planned - after the sunset we go to Bendeela for wombats, then r
 **18 Parramatta Rd, Lidcombe NSW 2141 · (02) 9166 4614 · Open 24 hours · about 1.5 km from home**
 
 - **Why here:** Open **24 hours**, right on the final approach to Sydney Olympic Park and only **1.5 km (about 4 min)** from 7 Australia Ave. Fuel up just before arriving home, as requested.
-- **Timing:** After the final Bendeela wombat stop (~10:20 pm), drive **~2 hr 02 min / 150 km** to Shell, arrive **~12:20-12:30 am**, refuel, then home **~12:35-12:40 am**.
+- **Timing:** Leave Bendeela after sunset/wombats at ~8:45 pm, drive **~2 hr 02 min / 150 km** to Shell, arrive **~10:47 pm**, refuel, then home **~11:00-11:10 pm**.
 - **Backup:** [Metro Petroleum Lidcombe](https://www.google.com/maps/search/?api=1&query=Metro%20Petroleum%20134%20John%20St%20Lidcombe%20NSW%202141) - 134 John St, Lidcombe, listed open 24 hours, about 2.5 km from home.
 
 ---
@@ -258,13 +257,12 @@ _Photo: [NSW National Parks - Red Rocks trig walking track](https://www.national
 
 | Place | What to shoot | Best light / time |
 |-------|---------------|-------------------|
-| Breakfast - The Highlands Classic Cafe | Cafe interior, breakfast plates, coffee, Bowral Road storefront | 9:20-10:00 am |
-| Mannings Lookout | Valley panorama, layered escarpments, fenced platform, people for scale, birds | 10:32-10:55 am |
-| Hampden Bridge + kayak launch | Bridge turrets and cables, quick launch photos, river and sandstone banks from the kayak, wildlife on the water | 11:13-11:30 am + 11:30 am-2:00 pm |
-| Bendeela Recreation Area | Riverside relax, river reflections, riverbank gums, grass and hills | 3:02-5:00 pm |
-| Kangaroo Valley Golf Course | Kangaroo mobs on green fairways, valley and escarpment backdrop, long-lens wildlife | 5:15-6:30 pm |
-| Drawing Room Rocks | Tables-and-chairs rock formations, sunset over Shoalhaven, silhouettes, coastal plain, blue hour | 7:55-8:30 pm |
-| Bendeela Recreation Area - night | Wombats on the grass after dark, red-light/low-beam only, no flash; stay 5 m away | 9:37-10:20 pm |
+| Breakfast - The Highlands Classic Cafe | Cafe interior, breakfast plates, coffee, Bowral Road storefront | 9:18-9:50 am |
+| Mannings Lookout | Valley panorama, layered escarpments, fenced platform, people for scale, birds | 10:22-10:45 am |
+| Hampden Bridge + kayak launch | Bridge turrets and cables, quick launch photos, river and sandstone banks from the kayak, wildlife on the water | 11:03-11:15 am + 11:15 am-1:45 pm |
+| Drawing Room Rocks | Tables-and-chairs rock formations, wide coastal plain and escarpment, afternoon light | 4:00-4:30 pm |
+| Kangaroo Valley Golf Course | Kangaroo mobs on green fairways, valley and escarpment backdrop, long-lens wildlife | 5:45-6:50 pm |
+| Bendeela Recreation Area - sunset + wombats | River sunset, silhouetted gums, reflections, wombats at dusk from 5 m with red light only | 7:05-8:45 pm |
 
 **Gear:** wide zoom (16-35 mm) for valley and sunset; 35/50 mm for people and picnic; 70-200 mm for kangaroos and birds; polariser; tripod for sunset/blue hour; **headtorch**; insect repellent; hat and water. Avoid flash on wildlife and do not fly drones in national parks.
 
@@ -273,7 +271,7 @@ _Photo: [NSW National Parks - Red Rocks trig walking track](https://www.national
 ## Practical Notes & Packing
 
 - **Toll-free all day:** all driving links use `avoid=tolls`. Fuel up before leaving Sydney Olympic Park; Mittagong or Moss Vale are good top-up stops.
-- **Distance/time:** **~385 km total, ~6 hr 05 min driving; home ~12:35-12:40 am** after the night wombats and Shell fuel stop. Share the drive home if possible - the final leg Bendeela → Shell is ~2 hr 02 min after dark.
+- **Distance/time:** **~370 km total, ~5 hr 45 min driving; home ~11:00-11:10 pm** after Bendeela sunset/wombats and the Shell fuel stop. Share the drive home if possible - the final leg Bendeela → Shell is ~2 hr 02 min after dark.
 - **Kayak:** must be booked ahead with **Kangaroo Valley Kayaks**, Hampden Bridge, 0428 999 426. Competent swimmers required. Bring quick-dry clothes, water shoes, a dry bag for the camera, sunscreen and a hat. Check river conditions; follow the operator's briefing and shuttle timing.
 - **Bendeela rules:** day use free, no booking; no pets, wood/charcoal fires or drones; portable gas barbecues allowed outside total fire bans. Stay 5 m from wildlife; never feed or chase wombats or kangaroos. At night use a red light or low beam, no flash, keep noise low.
 - **Tallowa Dam closed:** closed until mid-2027 for road repairs - do not include it.
@@ -293,4 +291,4 @@ _Photo: [NSW National Parks - Red Rocks trig walking track](https://www.national
 
 ---
 
-> **Final note:** Leave **7 Australia Ave at 8:00 am**; breakfast at The Highlands Classic Cafe, then **Mannings Lookout → Hampden Bridge + kayak on the Kangaroo River → late lunch at The Friendly Inn → Bendeela Recreation Area → Kangaroo Valley Golf Course (kangaroos) → Drawing Room Rocks for the ~8:10 pm sunset → Bendeela after dark for wombats (final stop) → Shell Reddy Express Lidcombe to refuel → home**. No dinner stop. Be at the Hampden Bridge kayak office by ~11:13 am and the Drawing Room Rocks trailhead by ~7:11 pm; bring a headtorch and expect home around **12:35-12:40 am**. It is **~385 km** and toll-free, under 400 km. If you want an earlier night, skip the after-sunset Bendeela wombat stop and drive straight home (home ~10:35-10:45 pm).
+> **Final note:** Leave **7 Australia Ave at 8:00 am**; breakfast at The Highlands Classic Cafe, then **Mannings Lookout → Hampden Bridge + kayak on the Kangaroo River → late lunch at The Friendly Inn → Drawing Room Rocks (late afternoon) → Kangaroo Valley Golf Course (kangaroos) → Bendeela Recreation Area for the ~8:10 pm sunset + wombats (final stop) → Shell Reddy Express Lidcombe to refuel → home**. No dinner stop. Be at the Hampden Bridge kayak office by ~11:03 am; bring a headtorch and expect home around **11:00-11:10 pm**. It is **~370 km** and toll-free, under 400 km. If you would rather see Drawing Room Rocks at sunset instead, swap the order and expect home after 12:30 am.

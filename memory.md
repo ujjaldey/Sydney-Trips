@@ -438,3 +438,12 @@ This file stores a persistent record of our conversations, decisions, preference
 - **Dropped:** Hampden Bridge village walk (Hampden Bridge only quick photo/kayak launch); no dinner (The Rutledge/Berry Thai removed from plan). Mannings is back in main. All options map = Mannings, Hampden, The Lookout, Red Rocks, Bendeela, Golf, Drawing, Bendeela -> Shell = ~421 km / ~6h56; reference only, too much with kayak.
 - **Maps:** Map 1 major route = Highlands -> Mannings -> Hampden(kayak) -> Bendeela -> Golf -> Drawing -> Bendeela -> Shell -> home = **385 km / 6h05**, under 400 km. Map 2 all options = 419 km to Shell +1.5 km home = 421 km / 6h56.
 - **File cleanup:** removed Berry Thai and The Rutledge images; file ~296 lines. No em/en dashes. Commit to follow.
+
+---
+
+## Session 22 - 2027-01-01 (Bendeela kept for sunset; Drawing Room Rocks before it)
+- User: "ok keep it for sunset. then visit drawing room before or after it?"
+- **Decision:** **Drawing Room Rocks before Bendeela**, in the late afternoon, because after the 8:10 pm sunset the clifftop walk is dark/unfenced and Bendeela is the sunset/wombat spot. New order: Home -> Highlands breakfast -> Mannings -> Hampden Bridge/kayak -> Friendly Inn late lunch -> **Drawing Room Rocks (late afternoon)** -> Golf Course kangaroos -> **Bendeela sunset + wombats (final stop)** -> Shell -> Home. No separate daytime Bendeela relax; kayak ends at Bendeela and evening visit covers sunset/wombats.
+- **Timings:** 8:00 depart; 9:18-9:50 breakfast; 10:22-10:45 Mannings; 11:03-11:15 Hampden check-in; 11:15-1:45 kayak; 1:50-2:35 late lunch; 3:15-5:05 Drawing Room Rocks; 5:45-6:50 golf kangaroos; 7:05-8:45 Bendeela sunset (8:10) + wombats; 8:45-10:47 drive to Shell; 10:47-10:57 refuel; home ~11:00-11:10 pm.
+- **Maps updated:** Map 1 major route = Highlands, Mannings, Hampden, Friendly, Drawing, Golf, Bendeela, Shell -> home = **370 km / 5 hr 45 min** (under 400). Map 2 all options = Mannings, Hampden, The Lookout, Red Rocks, Drawing, Golf, Bendeela -> Shell = 395 km to Shell +1.5 home = 396.5 km / 6h17; reference only, too much with kayak.
+- Practical notes/photography/final note updated: Drawing Room afternoon, Bendeela sunset+wombats 7:05-8:45, home ~11 pm, no dinner, Shell 24h. File ~294 lines, no em/en dashes.
