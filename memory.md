@@ -384,3 +384,13 @@ This file stores a persistent record of our conversations, decisions, preference
 - **2 Jan 2027 details:** sunrise ~5:48 am, sunset ~8:10 pm, civil twilight ~8:38 pm. Forecast ~19-26°C, partly cloudy, small shower chance, UV extreme. Saturday hours: Highlands Classic Cafe 7am-3pm; The Lookout 9am-3pm; Maddison's 6:30am-4pm; Valley Bliss 8am-2pm.
 - **Reminders:** Tallowa Dam still closed until mid-2027; Bendeela day use free/open 24h, no booking; check NPWS alerts for Mannings/Red Rocks and BOM before leaving.
 - Reused existing local photos in `images/kangaroo-valley/`; no em/en dashes.
+
+---
+
+## Session 17 - 2027-01-01 (Kangaroo Valley refocused on 3 musts + sunset plan)
+- User asked to avoid too many places, move extras to optional, keep a relaxed trip; must-see: **Bendeela Recreation Area, Kangaroo Valley Golf Course towards sunset, Drawing Room Rocks**. Asked which is best for sunset and to plan accordingly.
+- **Sunset verdict:** **Drawing Room Rocks is the best for the actual sunset** (west-facing unfenced clifftop over the Shoalhaven). Golf Course is best for kangaroos in late afternoon (5:00-6:15 pm), not the actual sunset. Bendeela is the relaxed daytime river stop (12:45-4:45 pm); staying for Drawing Room Rocks sunset means no Bendeela dusk wombats. Alternative noted: swap to Bendeela dusk if wombats are preferred.
+- **New main plan:** 8:00 home -> The Highlands Classic Cafe breakfast (~9:20-10:10) -> The Friendly Inn Hotel lunch (11:30-12:30) -> Bendeela 12:45-4:45 -> Golf Course kangaroos 5:00-6:15 -> Drawing Room Rocks trailhead ~6:55, sunset ~8:10, descend with headtorch -> home ~10:45-11:00 pm.
+- **Driving:** overall route Home -> Highlands -> Friendly Inn -> Bendeela -> Golf -> Drawing Room Rocks -> Home = **~345 km / ~4 hr 59 min** (Google Maps, avoid=tolls). Legs: 100 km/1h18; 45.2 km/44m; 8.8 km/12m; 12 km/15m; 32.2 km/41m; 147 km/1h52. Under 400 km.
+- **Sun 2 Jan:** sunrise ~5:48 am, sunset ~8:10 pm, civil twilight ~8:38 pm. Forecast ~19-26C, partly cloudy, small shower chance, UV extreme.
+- **Refocused `Kangaroo Valley Day Trip.md`** (~210 lines, down from 264): only 3 main places with photos; optional table now contains Mannings Lookout, Hampden Bridge/village, The Lookout Cambewarra, Red Rocks Trig and kayaking. Kept breakfast/lunch with photos, compact sunset plan, practical notes and credits. No hour-by-hour table.
