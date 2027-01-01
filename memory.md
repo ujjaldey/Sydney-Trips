@@ -374,3 +374,13 @@ This file stores a persistent record of our conversations, decisions, preference
 - **New order:** Cronulla Beach -> Darook Park (coffee/sandwiches) -> Hungry Point -> Voodoo Point car park -> walk Voodoo/Potter/Mushroom/Cape Baily -> Cape Solander -> home. Voodoo Point car park replaces long 6 km Cape Solander lighthouse walk, so day stays 6-7 hours.
 - **Tide/safety:** 1 Jan Kurnell low tide **10:33 am** (0.6 m), high **4:15 pm** (1.18 m). Plan visits the rock platform ~11:30 am-12:45 pm (about 1 hr after low). Warn: exposed reef break, fast-moving water, sharp rocks; no swimming/wading; skip Mushroom Rock if swell up; return on higher Cape Baily Track; Skylight Cave remains closed.
 - **Docs/photos updated:** Top 6 places now include Voodoo Point, Potter Point & Mushroom Rock. Removed old "skip" verdicts. Added 3 local photos in `images/cronulla-kurnell/`: `voodoo_point.jpg` (Google Maps - Voodoo Point, Michael Begg), `potter_point.jpg` (Wikimedia Commons, Maurice van Creij CC BY 3.0), `mushroom_rock.jpg` (Google Maps - Mushroom Rock, Xiao Zhuo Wen). Added walking loop map, place links, credits, references, tide details, photography and safety notes.
+
+---
+
+## Session 16 - 2027-01-01 (Kangaroo Valley retargeted to Sat 2 Jan 2027, shortened)
+- User asked to go back to the Kangaroo Valley day trip for **Saturday 2 January 2027**, starting **8:00 am** from 7 Australia Ave, can return any time at night, comfortable under 400 km (no hard limit).
+- **Updated `Kangaroo Valley Day Trip.md`** (same file, retargeted): title/date to Sat 2 Jan 2027; Saturday weekend hours noted; default plan now stays for **sunset ~8:10 pm** and dusk wombats at Bendeela, leaves ~8:30 pm, home ~10:45 pm. Driving ~340 km / ~5 hr 15 min (under 400 km), toll-free.
+- **Shortened the planner** from 435 lines to ~260 lines: removed the hour-by-hour timeline entirely; compressed Know Before You Go, Sun & Light (no full day table), Maps, Top 5 places, optional extras, food, practical notes and references. Kept all 5 top places, photos, maps, breakfast/lunch options, optional extras and photo credits.
+- **2 Jan 2027 details:** sunrise ~5:48 am, sunset ~8:10 pm, civil twilight ~8:38 pm. Forecast ~19-26°C, partly cloudy, small shower chance, UV extreme. Saturday hours: Highlands Classic Cafe 7am-3pm; The Lookout 9am-3pm; Maddison's 6:30am-4pm; Valley Bliss 8am-2pm.
+- **Reminders:** Tallowa Dam still closed until mid-2027; Bendeela day use free/open 24h, no booking; check NPWS alerts for Mannings/Red Rocks and BOM before leaving.
+- Reused existing local photos in `images/kangaroo-valley/`; no em/en dashes.
