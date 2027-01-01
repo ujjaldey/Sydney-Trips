@@ -404,3 +404,17 @@ This file stores a persistent record of our conversations, decisions, preference
 - **Optional places still have full details, best photos and Google Images links:** The Lookout Cambewarra Mountain (lunch-with-view alternative), Red Rocks Trig (1km return walk), kayaking. They are not on the main driving map.
 - **Timing:** 8:00 depart; breakfast 9:20-10:05; Mannings 10:37-11:12; Hampden 11:30-11:50; lunch 12:00-12:50; Bendeela 1:00-4:45; Golf 5:00-6:15; Drawing Room trailhead ~6:55; sunset 8:10; home ~10:45-11:00.
 - All main and optional places have photos, descriptions, maps and Google Images links. `Kangaroo Valley Day Trip.md` is ~281 lines. Commit to follow.
+
+---
+
+## Session 19 - 2027-01-01 (Kangaroo Valley timing for kangaroos, sunset and wombats + dinner + petrol + 2 maps)
+- User asked to time the day for the right places at the right time: kangaroos, sunset, and "that other animal" (wombats). Also asked for a decent cheap dinner (not unhealthy fast food), a petrol pump just before arriving home at night, and exactly two maps: one route with major options and one with all options.
+- **Final timed plan:**
+  - 8:00 depart; 9:20-10:05 breakfast The Highlands Classic Cafe; 10:37-11:12 Mannings Lookout; 11:30-11:50 Hampden Bridge; 12:00-12:50 lunch The Friendly Inn; 1:00-4:15 Bendeela (day, relaxed); 4:30-5:40 golf course kangaroos; 5:40-6:11 drive to Berry; 6:15-6:55 early dinner Berry Thai; 6:55-7:05 drive to Drawing Room Rocks; 7:05-7:50 climb; 8:10 sunset; 8:15-8:50 descend; 8:50-9:37 drive to Bendeela; 9:35-10:20 wombats after dark; 10:20-12:20 drive to Shell; 12:20-12:30 refuel; 12:35-12:40 home.
+- **Sunset verdict:** Drawing Room Rocks is best for actual sunset; golf course is late-afternoon kangaroos (4:30-5:40); Bendeela is visited twice: daytime relax + after-dark wombats (wombats nocturnal). Fallback: Bendeela dusk 7:00-8:10 pm if skipping Drawing Room sunset, home ~10:15-10:30.
+- **Dinner:** Berry Thai Restaurant, 6/97 Queen St, Berry, (02) 4425 1006, open 7 days dinner 5-9pm, 4.6 stars (442 reviews), $20-40; 10 min from Drawing Room Rocks trailhead. Healthy picks: satay, Tom Yum, veg/curry with steamed rice; ask mild/less oil, skip deep-fried. Backup INDIKA House of Tandoor, Shop 2/89 Queen St, Berry. Downloaded local photo `images/kangaroo-valley/berry-thai.jpg` from official website.
+- **Petrol before home:** Shell Reddy Express Lidcombe, 18 Parramatta Rd, Lidcombe NSW 2141, (02) 9166 4614, open 24 hours, ~1.5 km / 4 min from home. Backup Metro Petroleum, 134 John St, Lidcombe (24h, ~2.5 km). Bendeela -> Shell ~150 km / 2 hr 02 min.
+- **Two maps created in plan:**
+  - **Map 1 - route with major options (recommended timed plan):** Highlands, Mannings, Hampden, Bendeela, Golf, Berry Thai, Drawing, Bendeela, Shell, home. Google Maps ~385 km / ~6 hr 06 min, under 400.
+  - **Map 2 - route with all options:** adds The Lookout Cambewarra + Red Rocks Trig, omits Friendly Inn/Hampden? No: route = Mannings, Hampden, The Lookout, Red Rocks, Bendeela, Golf, Berry Thai, Drawing, Bendeela, destination Shell. 419 km to Shell + 1.5 km home = ~421 km / ~6 hr 57 min; over 400 comfort target, bigger/tighter day. Breakfast at Highlands on the way before Mannings.
+- File updated to ~316 lines with Berry Thai dinner section and Shell petrol section, updated credits/references and final note. No em/en dashes. Commit to follow.
